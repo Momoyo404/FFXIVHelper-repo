@@ -28,10 +28,10 @@
     "LoadPriority": 0,
     "Punchline": "镜头、角色与技能调节，地图扫描与 PVP 设置（/ffh）",
     "AcceptsFeedback": true,
-    "RepoUrl": "https://github.com/1843773386/FFXIVHelper-repo",
-    "LastUpdate": 1796839009,
-    "DownloadLinkInstall": "https://github.com/1843773386/FFXIVHelper-repo/releases/download/v1.0.55.0/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/1843773386/FFXIVHelper-repo/releases/download/v1.0.55.0/latest.zip",
-    "DownloadLinkTesting": "https://github.com/1843773386/FFXIVHelper-repo/releases/download/v1.0.55.0/latest.zip"
+    "RepoUrl": "https://github.com/Momoyo404/FFXIVHelper-repo",
+    "LastUpdate": 1796839506,
+    "DownloadLinkInstall": "https://github.com/Momoyo404/FFXIVHelper-repo/releases/download/v1.0.55.0/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/Momoyo404/FFXIVHelper-repo/releases/download/v1.0.55.0/latest.zip",
+    "DownloadLinkTesting": "https://github.com/Momoyo404/FFXIVHelper-repo/releases/download/v1.0.55.0/latest.zip"
   }
 ]
