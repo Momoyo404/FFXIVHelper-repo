@@ -3,8 +3,8 @@
     "Author": "Custom",
     "Name": "FFXIV Helper",
     "InternalName": "EasyZoomCustom",
-    "AssemblyVersion": "1.0.54.0",
-    "Description": "相机、角色与技能设置，支持地图扫描和 PVP 辅助。输入 /ffh 打开设置。",
+    "AssemblyVersion": "1.0.55.0",
+    "Description": "FFXIV 游戏辅助工具，输入 /ffh 打开设置。",
     "ApplicableVersion": "any",
     "Tags": [
       "zoom",
@@ -29,9 +29,9 @@
     "Punchline": "镜头、角色与技能调节，地图扫描与 PVP 设置（/ffh）",
     "AcceptsFeedback": true,
     "RepoUrl": "https://github.com/1843773386/FFXIVHelper-repo",
-    "LastUpdate": 1796838784,
-    "DownloadLinkInstall": "https://github.com/1843773386/FFXIVHelper-repo/releases/download/v1.0.54.0/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/1843773386/FFXIVHelper-repo/releases/download/v1.0.54.0/latest.zip",
-    "DownloadLinkTesting": "https://github.com/1843773386/FFXIVHelper-repo/releases/download/v1.0.54.0/latest.zip"
+    "LastUpdate": 1796839009,
+    "DownloadLinkInstall": "https://github.com/1843773386/FFXIVHelper-repo/releases/download/v1.0.55.0/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/1843773386/FFXIVHelper-repo/releases/download/v1.0.55.0/latest.zip",
+    "DownloadLinkTesting": "https://github.com/1843773386/FFXIVHelper-repo/releases/download/v1.0.55.0/latest.zip"
   }
 ]
