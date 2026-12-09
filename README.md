@@ -3,7 +3,7 @@
 Dalamud repository URL (keep this address for future updates):
 
 ```text
-https://raw.githubusercontent.com/1843773386/FFXIVHelper-repo/main/repo.json
+https://raw.githubusercontent.com/Momoyo404/FFXIVHelper-repo/main/repo.json
 ```
 
 ## Installation
@@ -13,6 +13,8 @@ https://raw.githubusercontent.com/1843773386/FFXIVHelper-repo/main/repo.json
 3. Open `/ffh` to configure the plugin.
 
 For automatic updates including third-party repositories, select **Automatically update all plugins** in your own Dalamud settings. Otherwise check/install updates through `/xlplugins`.
+
+If you previously installed through the repository URL under the old GitHub username, keep that repository entry for now. The old address currently remains compatible; changing the only repository entry does not migrate Dalamud's recorded installation source. Existing users do not need to reinstall or delete their configuration.
 
 Requires Dalamud API 15. Tested client version: `2026.11.25.0000.0000`. Other client versions require compatibility verification.
 The internal plugin name remains `EasyZoomCustom`; keep it unchanged when updating.
