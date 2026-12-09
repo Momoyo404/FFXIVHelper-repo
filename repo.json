@@ -1,1 +1,37 @@
-[]
+[
+  {
+    "Author": "Custom",
+    "Name": "FFXIV Helper",
+    "InternalName": "EasyZoomCustom",
+    "AssemblyVersion": "1.0.53.0",
+    "Description": "支持镜头扩展、高度升降、分组移速、自由移动、强制位移防护、碰撞、射程、目标圈与模型、咏唱与复唱减时、动画锁设置，以及地图对象、目标关系、血量、状态、读条与最近动作记录。PVP 设置支持忍者按目标血量与选中人数自动使用 LB。参数自动保存，各模块可恢复默认，并提供分级测试日志。",
+    "ApplicableVersion": "any",
+    "Tags": [
+      "zoom",
+      "camera",
+      "fov",
+      "height",
+      "movement",
+      "speed",
+      "collision",
+      "range",
+      "cast",
+      "animationlock",
+      "weaving",
+      "logs",
+      "scanner"
+    ],
+    "DalamudApiLevel": 15,
+    "LoadRequiredState": 0,
+    "LoadSync": false,
+    "CanUnloadAsync": false,
+    "LoadPriority": 0,
+    "Punchline": "镜头、角色与技能调节，地图扫描与 PVP 设置（/ffh）",
+    "AcceptsFeedback": true,
+    "RepoUrl": "https://github.com/1843773386/FFXIVHelper-repo",
+    "LastUpdate": 1796838302,
+    "DownloadLinkInstall": "https://github.com/1843773386/FFXIVHelper-repo/releases/download/v1.0.53.0/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/1843773386/FFXIVHelper-repo/releases/download/v1.0.53.0/latest.zip",
+    "DownloadLinkTesting": "https://github.com/1843773386/FFXIVHelper-repo/releases/download/v1.0.53.0/latest.zip"
+  }
+]
