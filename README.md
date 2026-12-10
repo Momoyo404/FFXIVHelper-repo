@@ -1,25 +1,22 @@
 # FFXIV Helper
 
-Dalamud repository URL (keep this address for future updates):
+FFXIV 游戏辅助工具，输入 `/ffh` 打开设置。
+
+## 安装
+
+1. 在 `/xlsettings` 的「实验性 → 自定义插件仓库」中添加并启用以下地址：
 
 ```text
 https://raw.githubusercontent.com/Momoyo404/FFXIVHelper-repo/main/repo.json
 ```
 
-## Installation
+2. 在 `/xlplugins` 中找到 **FFXIV Helper** 并安装。
+3. 输入 `/ffh` 打开设置。
 
-1. Open `/xlsettings` > Experimental > Custom Plugin Repositories. Add the URL above, enable it, and save.
-2. Open `/xlplugins`, find **FFXIV Helper**, and install it.
-3. Open `/ffh` to configure the plugin.
+## 更新
 
-For automatic updates including third-party repositories, select **Automatically update all plugins** in your own Dalamud settings. Otherwise check/install updates through `/xlplugins`.
+在卫月插件管理器中检查更新，也可以在卫月设置中启用自动更新。
 
-If you previously installed through the repository URL under the old GitHub username, keep that repository entry for now. The old address currently remains compatible; changing the only repository entry does not migrate Dalamud's recorded installation source. Existing users do not need to reinstall or delete their configuration.
+## 开发状态
 
-Requires Dalamud API 15. Tested client version: `2026.11.25.0000.0000`. Other client versions require compatibility verification.
-The internal plugin name remains `EasyZoomCustom`; keep it unchanged when updating.
-If you previously loaded a development copy, disable that copy and remove its Dev Plugin Location before installing through this repository. The developer can keep using the development copy separately for testing.
-
-## Releases
-
-Each version has an immutable `latest.zip` asset in its own GitHub Release. The repository index is updated only after the public asset passes checksum verification. User configuration and logs are not included.
+天宫挖宝目前处于开发中。
