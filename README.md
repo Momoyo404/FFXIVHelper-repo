@@ -10,7 +10,7 @@ https://raw.githubusercontent.com/Momoyo404/FFXIVHelper-repo/main/repo.json
 
 1. Open `/xlsettings` > Experimental > Custom Plugin Repositories. Add the URL above, enable it, and save.
 2. Open `/xlplugins`, find **FFXIV Helper**, and install it.
-3. Open `/ffh` to configure the plugin.
+3. Use `/ffh` to open settings. You can also use `/xldev` to show or hide the menu, then click **FFH** to toggle the settings window.
 
 For automatic updates including third-party repositories, select **Automatically update all plugins** in your own Dalamud settings. Otherwise check/install updates through `/xlplugins`.
 
